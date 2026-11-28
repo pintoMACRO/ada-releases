@@ -5,7 +5,7 @@
 <p align="center">
   <a href="../../releases/latest"><img alt="Última versión" src="https://img.shields.io/github/v/release/pintoMACRO/ada-releases?label=versi%C3%B3n&color=2DD4BF"></a>
   <a href="../../releases"><img alt="Descargas" src="https://img.shields.io/github/downloads/pintoMACRO/ada-releases/total?label=descargas&color=8B5CF6"></a>
-  <img alt="Plataformas" src="https://img.shields.io/badge/Android%20%C2%B7%20Windows%20%C2%B7%20Web-1C2457">
+  <img alt="Plataformas" src="https://img.shields.io/badge/Android%20%C2%B7%20iPhone%20%C2%B7%20Windows%20%C2%B7%20Web-1C2457">
   <img alt="Cifrado" src="https://img.shields.io/badge/datos-cifrados%20en%20tu%20equipo-22C55E">
 </p>
 
@@ -17,8 +17,12 @@
 <p align="center">
   <a href="../../releases/latest/download/Ada.apk"><img alt="Descargar para Android" src="https://img.shields.io/badge/Descargar-Android%20(.apk)-3DDC84?style=for-the-badge&logo=android&logoColor=white"></a>
   &nbsp;
+  <a href="#-iphone-y-ipad"><img alt="Instalar en iPhone" src="https://img.shields.io/badge/Instalar-iPhone%20(Safari)-000000?style=for-the-badge&logo=apple&logoColor=white"></a>
+  &nbsp;
   <a href="../../releases/latest/download/Ada-windows.zip"><img alt="Descargar para Windows" src="https://img.shields.io/badge/Descargar-Windows%20(.zip)-0078D4?style=for-the-badge&logo=windows&logoColor=white"></a>
 </p>
+
+<p align="center"><b>Enlace para iPhone:</b> <a href="https://pintomacro.github.io/ada-releases/">pintomacro.github.io/ada-releases</a> (ábrelo en Safari y sigue <a href="#-iphone-y-ipad">estos 5 pasos</a>)</p>
 
 ---
 
@@ -34,6 +38,15 @@
 | 🎨 **Cuatro temas** | iPhone, Minimalista, Amigable y Aurora, todos en *liquid glass*, y varias letras para escoger (incluida una pensada para baja visión). |
 | 🔒 **Privado** | Todo se queda en tu equipo, cifrado con tu PIN. Hay un modo para computadores compartidos que no guarda nada. |
 | ⬆️ **Se actualiza sola** | Cuando sale una versión nueva aparece **«Actualizar»** en Inicio. Un toque y listo. |
+
+## Cómo funciona
+
+1. **Tú descargas tus datos** de la universidad: el PDF del horario y el del registro académico (Academusoft) y el calendario de Atena (Moodle). Ada nunca te pide usuario ni contraseña.
+2. **Ada los lee dentro de tu equipo.** Saca materias, salones, docentes, horas, cortes y fechas de entrega. Nada se sube a internet: Ada no tiene servidor.
+3. **Lo guarda cifrado con tu PIN** de 4 dígitos (AES-256). Sin el PIN, nadie puede leerlo.
+4. **Te lo muestra ordenado:** lo que sigue hoy, lo que vence primero, tus notas por corte y cuánto te falta para pasar.
+5. **Funciona sin internet.** Solo usa la red para buscar versiones nuevas y, si quieres, para actualizar Atena con su enlace.
+6. **Te avisa si tus datos están viejos:** un semáforo verde, amarillo o rojo según cuánto hace que importaste el horario, las notas o las entregas.
 
 ## Capturas
 
@@ -60,6 +73,28 @@
 5. Abre **Ada**, crea un PIN de 4 dígitos y acepta los avisos cuando te los pida.
 
 > Requiere Android 7.0 o superior.
+
+### 🍎 iPhone y iPad
+
+> En iPhone **no hay archivo para descargar** (los .apk son solo para Android). Ada se instala desde Safari en la pantalla de inicio. Es gratis, **no caduca** como las apps instaladas con AltStore o Xcode y **abre sin internet**.
+
+**Paso a paso:**
+
+1. En tu iPhone abre **Safari** y entra a 👉 **[pintomacro.github.io/ada-releases](https://pintomacro.github.io/ada-releases/)**. Desde iOS 16.4 también sirve Chrome.
+2. Espera a que cargue Ada, hasta que veas *«Hola, soy Ada»*. **No crees el PIN todavía.**
+3. Toca el botón **Compartir**: el cuadro con una flecha hacia arriba. En iPhone está abajo; en iPad, arriba a la derecha.
+4. Baja en el menú y toca **Agregar a inicio**. Si no aparece, toca **Editar acciones…** al final y agrégalo.
+5. Si aparece **Abrir como app web**, déjalo activado. Toca **Agregar**: el ícono de Ada queda en tu pantalla de inicio.
+6. **Cierra Safari y abre Ada desde su ícono.** Ahí crea tu PIN e importa tu horario y tu Atena.
+
+**Tenlo en cuenta:**
+
+- ⚠️ **Usa siempre el ícono, no la pestaña de Safari.** El iPhone guarda por separado los datos de Safari y los de la app instalada. Lo que importes en Safari no aparece en el ícono.
+- 📴 **Sin internet:** ábrela una vez con internet después de instalarla. Desde ahí abre sin conexión.
+- 🗂️ **Tus datos se quedan:** instalada en la pantalla de inicio, el iPhone no los borra aunque pases días sin abrirla. En una pestaña de Safari podría borrarlos tras 7 días sin uso.
+- 📅 **Atena en iPhone:** súbelo como archivo `.ics`: en Atena, **Calendario → Importar o exportar calendarios → Exportar → Guardar en Archivos**, y en Ada elige ese archivo. El enlace del calendario no se puede leer desde el navegador.
+- 🔕 **Avisos:** en iPhone, Ada no puede programar avisos. La pestaña **Entregas** te muestra primero lo que vence antes.
+- ⬆️ **Actualizaciones:** no tienes que hacer nada. Cuando la abres con internet, Ada descarga la versión nueva y la usa la siguiente vez que la abras.
 
 ### 💻 Windows
 
@@ -105,12 +140,14 @@ Ada revisa este repositorio cada vez que se abre. Si hay una versión nueva:
 3. **Android:** se abre el instalador de siempre; toca *Actualizar*.
    **Windows:** Ada se cierra, reemplaza sus archivos y vuelve a abrirse sola.
 
-Tus datos no se tocan al actualizar. También puedes buscar a mano en **Perfil → Versión**.
+   **iPhone:** no hay que hacer nada; se actualiza sola al abrirla con internet.
+
+Tus datos no se tocan al actualizar. En Android y Windows también puedes buscar a mano en **Perfil → Versión**.
 
 ## Privacidad y seguridad
 
 - El PDF y el calendario se leen **dentro de tu equipo**. Ada no tiene servidor y no envía tus datos a ningún lado.
-- Lo único que consulta en internet es este repositorio (para saber si hay versión nueva) y, si la usas, la URL de calendario de Atena.
+- Lo único que consulta en internet es este repositorio (para saber si hay versión nueva) y, si la usas, la URL de calendario de Atena. La página para iPhone solo entrega la app: tus datos nunca se envían ahí.
 - Todo se guarda **cifrado** con tu PIN: PBKDF2-SHA256 (100 000 iteraciones) + AES-256-GCM. Sin el PIN el archivo es ilegible.
 - **Modo computador compartido:** en la pantalla del PIN puedes elegir no guardar nada; todo se borra al bloquear o tras 5 minutos sin uso, y no se programan avisos.
 - **Perfil → Borrar todo** elimina tus datos y cancela los avisos.
@@ -138,7 +175,19 @@ Porque Ada no está en Play Store ni firmada con un certificado comercial. Las d
 <details>
 <summary><b>¿Hay versión para iPhone?</b></summary>
 
-Todavía no se publica para iPhone (requiere la App Store). El tema *iPhone* está pensado para cuando exista.
+Sí. Se instala desde Safari en la pantalla de inicio: sigue **[los pasos para iPhone](#-iphone-y-ipad)**. No pasa por la App Store, así que no necesita cuenta de desarrollador ni caduca a los 7 días.
+</details>
+
+<details>
+<summary><b>En iPhone, Ada sale en blanco o no abre.</b></summary>
+
+Ábrela una vez **con internet** desde el ícono y espera a que cargue: así termina de guardarse en el teléfono. Si aun así no abre, mantén presionado el ícono → **Eliminar app** y repite los pasos de instalación. Ojo: esto borra los datos de Ada en ese iPhone y tendrás que volver a importarlos.
+</details>
+
+<details>
+<summary><b>En iPhone, importé mis datos pero al abrir el ícono no están.</b></summary>
+
+Seguramente los importaste en la pestaña de Safari. El iPhone guarda aparte los datos de Safari y los del ícono. Ábrela desde el ícono y vuelve a importar ahí: toma un minuto.
 </details>
 
 <details>
@@ -159,4 +208,4 @@ Todas las versiones, con sus notas y archivos, están en **[Releases](../../rele
 
 ---
 
-<p align="center"><img src="docs/ada.png" width="64" alt=""><br><sub>Ada no es una app oficial de las Unidades Tecnológicas de Santander.<br>Este repositorio contiene solo los instaladores.</sub></p>
+<p align="center"><img src="docs/ada.png" width="64" alt=""><br><sub>Ada no es una app oficial de las Unidades Tecnológicas de Santander.<br>Este repositorio contiene los instaladores y, en la rama <code>gh-pages</code>, la versión para iPhone y web.</sub></p>
