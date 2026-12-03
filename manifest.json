@@ -1,0 +1,38 @@
+{
+    "id": "./",
+    "name": "Ada",
+    "short_name": "Ada",
+    "start_url": "./",
+    "scope": "./",
+    "lang": "es-CO",
+    "display": "standalone",
+    "background_color": "#0A0F1F",
+    "theme_color": "#1C2457",
+    "description": "Tu horario, notas y entregas de las UTS en un solo lugar, sin internet y cifrado en tu equipo.",
+    "orientation": "portrait-primary",
+    "prefer_related_applications": false,
+    "icons": [
+        {
+            "src": "icons/Icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-maskable-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "icons/Icon-maskable-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ]
+}

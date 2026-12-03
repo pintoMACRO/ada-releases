@@ -1,0 +1,251 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "url": "assets/AssetManifest.bin.ada66f93.json",
+      "hash": "ada66f93",
+      "size": 1162,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/AssetManifest.f8ce7aa4.bin",
+      "hash": "f8ce7aa4",
+      "size": 870,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/FontManifest.46437bcb.json",
+      "hash": "46437bcb",
+      "size": 176,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/NOTICES.5512674c",
+      "hash": "5512674c",
+      "size": 1450526,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/google_fonts/Inter-Bold.28831609.ttf",
+      "hash": "28831609",
+      "size": 420428,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/google_fonts/Inter-ExtraBold.e6756ad5.ttf",
+      "hash": "e6756ad5",
+      "size": 421796,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/google_fonts/Inter-Medium.97ad806f.ttf",
+      "hash": "97ad806f",
+      "size": 417300,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/google_fonts/Inter-Regular.40d692fc.ttf",
+      "hash": "40d692fc",
+      "size": 411640,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/google_fonts/Inter-SemiBold.78a843fa.ttf",
+      "hash": "78a843fa",
+      "size": 419744,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/google_fonts/OFL-Inter.262481e8.txt",
+      "hash": "262481e8",
+      "size": 4380,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/fonts/MaterialIcons-Regular.87437cd6.otf",
+      "hash": "87437cd6",
+      "size": 11080,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/fonts/fallback/Roboto-Regular.79e85140.ttf",
+      "hash": "79e85140",
+      "size": 171676,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/packages/flutter_local_notifications_web/web/notifications_service_worker.566f47dc.js",
+      "hash": "566f47dc",
+      "size": 3407,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/packages/material_ui/shaders/ink_sparkle.2dca5ab9.frag",
+      "hash": "2dca5ab9",
+      "size": 8890,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/shaders/ink_sparkle.2dca5ab9.frag",
+      "hash": "2dca5ab9",
+      "size": 8890,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/shaders/stretch_effect.ab412f07.frag",
+      "hash": "ab412f07",
+      "size": 6737,
+      "urlHashed": true
+    },
+    {
+      "url": "canvaskit/canvaskit.js",
+      "hash": "4719b51c",
+      "size": 87031,
+      "urlHashed": false
+    },
+    {
+      "url": "canvaskit/canvaskit.wasm",
+      "hash": "f3c2ff16",
+      "size": 7315452,
+      "urlHashed": false
+    },
+    {
+      "url": "canvaskit/chromium/canvaskit.js",
+      "hash": "b836e30a",
+      "size": 86270,
+      "urlHashed": false
+    },
+    {
+      "url": "canvaskit/chromium/canvaskit.wasm",
+      "hash": "e269e717",
+      "size": 5463539,
+      "urlHashed": false
+    },
+    {
+      "url": "canvaskit/skwasm.js",
+      "hash": "02e82120",
+      "size": 63987,
+      "urlHashed": false
+    },
+    {
+      "url": "canvaskit/skwasm.wasm",
+      "hash": "eee8d996",
+      "size": 3612593,
+      "urlHashed": false
+    },
+    {
+      "url": "canvaskit/skwasm_heavy.js",
+      "hash": "545e678b",
+      "size": 64100,
+      "urlHashed": false
+    },
+    {
+      "url": "canvaskit/skwasm_heavy.wasm",
+      "hash": "7f038b46",
+      "size": 5232730,
+      "urlHashed": false
+    },
+    {
+      "url": "canvaskit/webparagraph/canvaskit.js",
+      "hash": "6a95972e",
+      "size": 76114,
+      "urlHashed": false
+    },
+    {
+      "url": "canvaskit/webparagraph/canvaskit.wasm",
+      "hash": "01f0337c",
+      "size": 3753480,
+      "urlHashed": false
+    },
+    {
+      "url": "canvaskit/wimp.js",
+      "hash": "7a8fd95f",
+      "size": 59634,
+      "urlHashed": false
+    },
+    {
+      "url": "canvaskit/wimp.wasm",
+      "hash": "01d9aac3",
+      "size": 3604775,
+      "urlHashed": false
+    },
+    {
+      "url": "favicon.png",
+      "hash": "d802fd5f",
+      "size": 730,
+      "urlHashed": false
+    },
+    {
+      "url": "flutter.js",
+      "hash": "d2e7708f",
+      "size": 13169,
+      "urlHashed": false
+    },
+    {
+      "url": "flutter_bootstrap.js",
+      "hash": "0a895174",
+      "size": 14723,
+      "urlHashed": false
+    },
+    {
+      "url": "icons/Icon-192.png",
+      "hash": "accd0a48",
+      "size": 30832,
+      "urlHashed": false
+    },
+    {
+      "url": "icons/Icon-512.png",
+      "hash": "049527f1",
+      "size": 158083,
+      "urlHashed": false
+    },
+    {
+      "url": "icons/Icon-maskable-192.png",
+      "hash": "accd0a48",
+      "size": 30832,
+      "urlHashed": false
+    },
+    {
+      "url": "icons/Icon-maskable-512.png",
+      "hash": "049527f1",
+      "size": 158083,
+      "urlHashed": false
+    },
+    {
+      "url": "icons/apple-touch-icon.png",
+      "hash": "9aa0e921",
+      "size": 50878,
+      "urlHashed": false
+    },
+    {
+      "url": "index.html",
+      "hash": "5d64b79d",
+      "size": 2789,
+      "urlHashed": false
+    },
+    {
+      "url": "main.dart.0fe9e3fe.js",
+      "hash": "0fe9e3fe",
+      "size": 9385780,
+      "urlHashed": true
+    },
+    {
+      "url": "manifest.json",
+      "hash": "608e80cf",
+      "size": 1030,
+      "urlHashed": false
+    },
+    {
+      "url": "sw.js",
+      "hash": "93dbbbd2",
+      "size": 3237,
+      "urlHashed": false
+    },
+    {
+      "url": "version.json",
+      "hash": "69cb4e95",
+      "size": 107,
+      "urlHashed": false
+    }
+  ]
+}
